@@ -62,4 +62,7 @@ Check out a few resources that may come in handy when working with NestJS:
       // },
     }),
 
-```    
+```
+
+### Node.js Learning Resource:
+`https://nodejsdesignpatterns.com/#faq`

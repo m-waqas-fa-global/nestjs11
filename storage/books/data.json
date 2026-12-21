@@ -1,0 +1,127 @@
+{
+  "success": true,
+  "statusCode": 200,
+  "message": "Order detail fetched",
+  "data": [
+    {
+      "order_id": 2,
+      "user_id": 8,
+      "order_number": "ORD-96119",
+      "subtotal": "3689.97",
+      "discount_pct": "5.00",
+      "tax_pct": "2.00",
+      "total_amount": "3686.97",
+      "shipping_address": {
+        "phone": "1234567890",
+        "full_name": "Muhammad Waqas",
+        "address_line_1": "123 Main Street"
+      },
+      "order_status": "confirmed",
+      "payment_status": "paid",
+      "items": [
+        {
+          "book_title": "Think Again",
+          "quantity": 3,
+          "unit_price": "29.99",
+          "total_price": "89.97"
+        },
+        {
+          "book_title": "Khud sa Khuda Tak",
+          "quantity": 2,
+          "unit_price": "1800.00",
+          "total_price": "3600.00"
+        }
+      ]
+    },
+    {
+      "order_id": 5,
+      "user_id": 8,
+      "order_number": "ORD-64394",
+      "subtotal": "116010.00",
+      "discount_pct": "5.00",
+      "tax_pct": "2.00",
+      "total_amount": "116007.00",
+      "shipping_address": {
+        "phone": "1234567890",
+        "full_name": "Muhammad Waqas",
+        "address_line_1": "123 Main Street"
+      },
+      "order_status": "confirmed",
+      "payment_status": "paid",
+      "items": [
+        {
+          "book_title": "Start Now Get Perfect Later",
+          "quantity": 2,
+          "unit_price": "12890.00",
+          "total_price": "25780.00"
+        },
+        {
+          "book_title": "ZERO TO ONE ",
+          "quantity": 4,
+          "unit_price": "12890.00",
+          "total_price": "51560.00"
+        },
+        {
+          "book_title": "THE CORPORATE STARTUP",
+          "quantity": 3,
+          "unit_price": "12890.00",
+          "total_price": "38670.00"
+        }
+      ]
+    },
+    {
+      "order_id": 6,
+      "user_id": 8,
+      "order_number": "ORD-91109",
+      "subtotal": "14000.00",
+      "discount_pct": "5.00",
+      "tax_pct": "2.00",
+      "total_amount": "13997.00",
+      "shipping_address": {
+        "phone": "1234567890",
+        "full_name": "Muhammad Waqas",
+        "address_line_1": "123 Main Street"
+      },
+      "order_status": "confirmed",
+      "payment_status": "paid",
+      "items": [
+        {
+          "book_title": "Milk and Honey",
+          "quantity": 2,
+          "unit_price": "6000.00",
+          "total_price": "12000.00"
+        },
+        {
+          "book_title": "Stop In The Name Of God",
+          "quantity": 1,
+          "unit_price": "2000.00",
+          "total_price": "2000.00"
+        }
+      ]
+    },
+    {
+      "order_id": 7,
+      "user_id": 8,
+      "order_number": "ORD-53519",
+      "subtotal": "1120.00",
+      "discount_pct": "5.00",
+      "tax_pct": "2.00",
+      "total_amount": "1117.00",
+      "shipping_address": {
+        "phone": "00330303033",
+        "full_name": "Muhammad Waqas",
+        "address_line_1": "gulshan colony lahore"
+      },
+      "order_status": "confirmed",
+      "payment_status": "paid",
+      "items": [
+        {
+          "book_title": "Computers",
+          "quantity": 2,
+          "unit_price": "560.00",
+          "total_price": "1120.00"
+        }
+      ]
+    }
+  ]
+}
