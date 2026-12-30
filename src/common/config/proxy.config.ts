@@ -1,18 +1,16 @@
 const SOCIALMEDIA = [
     'instagram.com',
-    'tiktok.com',
-    'facebook.com',
     'api.instagram.com'
 ];
 
 const SOCIALSITES = [
-    'wisden.com',
+    'rovermd.com',
     'arena.ai',
     'angularspace.com',
 ]
 
 const CRICKETSITES = [
-    'wisden.com',
+    'rovermd.com',
     'arena.ai',
     'angularspace.com',
 ]
