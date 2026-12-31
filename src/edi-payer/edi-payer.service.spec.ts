@@ -1,15 +1,15 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { Hl7EpdService } from './hl7-epd.service';
+import { EdiPayerService } from './edi-payer.service';
 
-describe('Hl7EpdService', () => {
-  let service: Hl7EpdService;
+describe('EdiPayerService', () => {
+  let service: EdiPayerService;
 
   beforeEach(async () => {
     const module: TestingModule = await Test.createTestingModule({
-      providers: [Hl7EpdService],
+      providers: [EdiPayerService],
     }).compile();
 
-    service = module.get<Hl7EpdService>(Hl7EpdService);
+    service = module.get<EdiPayerService>(EdiPayerService);
   });
 
   it('should be defined', () => {

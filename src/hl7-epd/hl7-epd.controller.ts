@@ -1,7 +1,6 @@
 import { Controller, Get, Header } from '@nestjs/common';
 import { Hl7EpdService } from './services/hl7-epd.service';
 
-
 @Controller('hl7-epd')
 export class Hl7EpdController {
   constructor(private readonly hl7EpdService: Hl7EpdService) {}
@@ -84,13 +83,13 @@ export class Hl7EpdController {
   }
 
   private patientData = {
-          mrn: "1004592",
+      mrn: "1004592",
           bsn: "999999999",
           firstName: "Ali",
-          lastName: "WAQAS",
+          lastName: "Ahmad",
           dob: "1985-04-12",
           gender: "M",
-          street: "Gulshan Colony Lahore",
+          street: "XYZ Address Lahore",
           city: "Lahore",
           postalCode: "1015",
           phone: "+31612345678",

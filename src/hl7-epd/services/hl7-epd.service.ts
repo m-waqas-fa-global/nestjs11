@@ -66,5 +66,21 @@ export class Hl7EpdService {
       data:message.toString()
   };
   }
+
+
+     // ======================  Send Generated HL7 to EPD/TSystem =====================
+  // async function sendToEPD(hl7Message) {
+  // const client = new Client({ host: "10.0.0.50", version: "2.5" });
+
+  // const connection = client.createConnection({ port: 2575 }, async (res) => {
+  //   const ackCode = res.getMessage().get("MSA.1").toString();
+  //   // AA = Application Accept, AE = Application Error, AR = Application Reject
+  //   console.log("EPD Response Code:", ackCode);
+  //   await connection.close();
+  // });
+
+  // await connection.sendMessage(hl7Message);
+// }
+
  
 }
